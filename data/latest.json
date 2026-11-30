@@ -1,1226 +1,529 @@
 {
-  "date": "2026-11-19",
+  "date": "2026-11-30",
   "osaka": [
     {
-      "hash_id": "4923a05d262271bec9c691f13c29c18b",
-      "title": "ボージョレ・ヌーボー 販売が解禁",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "df3dd09b266bb9b812cd9e1b1b1dc332",
+      "title": "和歌山县将举办“和歌山野味节”，开幕前举行试吃会",
+      "date": "2026-11-30",
+      "importance": "A",
       "labels": [
-        "低相关"
+        "饮食",
+        "观光",
+        "文化"
       ],
       "source_label": "NHK大阪",
       "region": "osaka",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78275",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261119de78275/20261119de78275_E0000191495_1_l.jpg"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83819",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83819/20261130de83819_E0000225499_1_l.jpg"
     },
     {
-      "hash_id": "133060bc38c2d8c0e443a657c43b7d73",
-      "title": "兵庫 伊丹 女児死亡“パパたたく”警察調べた児相側の記録に",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "7711b605ee9f94caaa2dc1a434aedb27",
+      "title": "大阪丰中市小学发生250余人集体感染，疑为诺如病毒所致",
+      "date": "2026-11-30",
+      "importance": "S",
       "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK大阪",
-      "region": "osaka",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78253",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261119de78253/20261119de78253_E0000191400_1_l.jpg"
-    },
-    {
-      "hash_id": "e28eb786fe862b38ad6ffd3ca925344b",
-      "title": "神戸市 マンション限定の「空室税」導入へ 条例案提出方針",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK大阪",
-      "region": "osaka",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78271",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261119de78271/20261119de78271_E0000191417_1_l.jpg"
-    },
-    {
-      "hash_id": "f5fc87003148d6889f82ca4075702940",
-      "title": "兵庫 伊丹 3歳女児死亡 数十か所のあざ 生活実態など捜査",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK大阪",
-      "region": "osaka",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78115",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261119de78115/20261119de78115_E0000190794_1_l.jpg"
-    },
-    {
-      "hash_id": "4e480d0684deaf4b04d2c7f87791539e",
-      "title": "大阪 箕面市 国に不発弾の処理費用の全額負担要望へ",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK大阪",
-      "region": "osaka",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261118de78050",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261118de78050/20261118de78050_E0000190793_1_l.jpg"
-    },
-    {
-      "hash_id": "6d0d712f4a130c4e5e89570b7e8f76ed",
-      "title": "黒門市場大型セールＰＲ　近畿新聞折込広告協など",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "読売新聞大阪",
-      "region": "osaka",
-      "url": "https://www.yomiuri.co.jp/local/osaka/news/20261118-GYTNT00218/",
-      "image_url": "https://www.yomiuri.co.jp/media/2026/11/20261118-GYTNI00220-1.jpg?type=ogp"
-    },
-    {
-      "hash_id": "caa29be8af90edfc4e178ce4462348f5",
-      "title": "性暴力の被害相談、LINEで　若者に身近に　大阪府が19日から",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
+        "教育",
+        "医疗",
+        "防灾"
       ],
       "source_label": "朝日新聞大阪",
       "region": "osaka",
-      "url": "https://www.asahi.com/articles/ASVCL35GCVCLOXIE02KM.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261118003817_comm.jpg"
+      "url": "https://www.asahi.com/articles/ASVCZ3FDMVCZOXIE02DM.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261130003999_comm.jpg"
     },
     {
-      "hash_id": "f813670102b0fbfabdaa82ff3c5966a1",
-      "title": "盗まれた国産高級車、ロンダリングで暴力団へ？　グループ10人逮捕",
-      "date": "2026-11-18",
-      "importance": "C",
+      "hash_id": "76142b11e61716fa70f8e463bc849428",
+      "title": "PL学园将于2028年度停止招生，一个时代落幕",
+      "date": "2026-11-30",
+      "importance": "B",
       "labels": [
-        "低相关"
+        "体育",
+        "教育",
+        "文化"
       ],
       "source_label": "朝日新聞大阪",
       "region": "osaka",
-      "url": "https://www.asahi.com/articles/ASVCL43DYVCLPTIL019M.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261118004769_comm.jpg"
+      "url": "https://www.asahi.com/articles/ASVCZ2S8MVCZPTIL012M.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261130003255_comm.jpg"
     },
     {
-      "hash_id": "80bc72e43a8c3f3d53a5eaf236cf4abf",
-      "title": "大阪都構想の｢協定書｣案を提示　今月中にもとりまとめ国に報告へ",
-      "date": "2026-11-18",
-      "importance": "C",
+      "hash_id": "216b98648bf6bbd8eb77b1cf0f252c29",
+      "title": "大阪丰中市一所小学约250名师生疑似诺如病毒集体感染",
+      "date": "2026-11-30",
+      "importance": "S",
       "labels": [
-        "低相关"
-      ],
-      "source_label": "朝日新聞大阪",
-      "region": "osaka",
-      "url": "https://www.asahi.com/articles/ASVCL3D82VCLOXIE003M.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261118003998_comm.jpg"
-    },
-    {
-      "hash_id": "87dabb34bf6f9c825cb9afccd409b0b5",
-      "title": "阪神優勝パレード、米移籍めざす佐藤選手は不参加　35人が参加へ",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "朝日新聞大阪",
-      "region": "osaka",
-      "url": "https://www.asahi.com/articles/ASVCL2RL6VCLOXIE01WM.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261118003420_comm.jpg"
-    },
-    {
-      "hash_id": "de06bd908c89ec0c54c1f9f785e814d2",
-      "title": "山口組ナンバー3を逮捕　車の名義変更の際に虚偽の申請をした疑い",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "朝日新聞大阪",
-      "region": "osaka",
-      "url": "https://www.asahi.com/articles/ASVCL2J4RVCLPTIL008M.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261118003336_comm.jpg"
-    },
-    {
-      "hash_id": "1b6caf2c91cf0032079e7ebba4d329e6",
-      "title": "阪神 湯浅京己投手が育成契約に 2回の国指定難病の手術",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
+        "教育",
+        "医疗",
+        "防灾"
       ],
       "source_label": "NHK大阪",
       "region": "osaka",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261118de77995",
-      "image_url": "https://imgu.web.nhk/common/news/eyecatch/nhk-one-news_eyecatch-1280x720.png"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83948",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83948/20261130de83948_E0000226528_1_l.jpg"
     },
     {
-      "hash_id": "2c15b7eeee4305c27925861bdc62e041",
-      "title": "「大阪都構想」協定書案示される 次回取りまとめへ 法定協議会",
-      "date": "2026-11-18",
-      "importance": "C",
+      "hash_id": "092dbf994993827d1c29a96fc2961d1a",
+      "title": "奈良县香芝市民办幼儿园发生果冻窒息致死事故，市政府要求园方提交防复发措施报告",
+      "date": "2026-11-30",
+      "importance": "S",
       "labels": [
-        "低相关"
+        "亲子",
+        "教育",
+        "防灾"
       ],
       "source_label": "NHK大阪",
       "region": "osaka",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261118de77947",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261118de77947/20261118de77947_E0000190355_1_l.jpg"
-    },
-    {
-      "hash_id": "29baac0cc9da74091a0907a19c3f67f8",
-      "title": "和歌山 田辺 高校生が超小型人工衛星の組み立てに挑戦",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK大阪",
-      "region": "osaka",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261118de77954",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261118de77954/20261118de77954_E0000189448_1_l.jpg"
-    },
-    {
-      "hash_id": "b07c78fffcb866dc1af2330715ddb79e",
-      "title": "橋を愛するラジオDJ　フェスも開催、技術者の情熱伝える架け橋に",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "朝日新聞大阪",
-      "region": "osaka",
-      "url": "https://www.asahi.com/articles/ASVCG1FX5VCGOXIE03MM.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261114001751_comm.jpg"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83848",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83848/20261130de83848_E0000225407_1_l.jpg"
     }
   ],
   "tokyo": [
     {
-      "hash_id": "79c078b9613ded0460942b94a31eedda",
-      "title": "下半身に障害ある男性宅に放火か、訪問介護の男「スピリタスで着火」",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "302833468ac5c97636b7b90c7a07c670",
+      "title": "时隔7年重启‘炭火烤秋刀鱼会’，横滨・町田‘孩子之国’欢度秋日美食",
+      "date": "2026-11-30",
+      "importance": "A",
       "labels": [
-        "低相关"
+        "亲子",
+        "饮食",
+        "文化"
       ],
       "source_label": "朝日新聞東京",
       "region": "tokyo",
-      "url": "https://www.asahi.com/articles/ASVCM10CSVCMUTIL004M.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261119001677_comm.jpg"
+      "url": "https://www.asahi.com/articles/ASVCY4FKMVCYULIP003M.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261129003931_comm.jpg"
     },
     {
-      "hash_id": "d1b87b72bcaaa07e5966e21cd5b86b07",
-      "title": "ベトナムから特殊詐欺指示?　困窮の留学生勧誘、自宅に携帯100台",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "80ba5383dec06ecf168c1a088db54f1d",
+      "title": "世田谷区举办儿童职业体验节，亲子共度趣味学习日",
+      "date": "2026-11-30",
+      "importance": "A",
       "labels": [
-        "低相关"
+        "亲子",
+        "教育",
+        "文化"
       ],
       "source_label": "朝日新聞東京",
       "region": "tokyo",
-      "url": "https://www.asahi.com/articles/ASVCL41Q2VCLUTIL02NM.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261118004694_comm.jpg"
+      "url": "https://www.asahi.com/articles/ASVCY4GRFVCYUFEV002M.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261129003948_comm.jpg"
     },
     {
-      "hash_id": "1c788d8dce3e41720bf5320fc2c089c2",
-      "title": "障害のある人が得意な表現活動で働く「アーツ雇用」、銀座で作品展",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "7a73d185797c22605b84c83d16deaf0b",
+      "title": "东京马喰町站女性被推落轨道遭列车碾压身亡，中国籍男大学生被捕",
+      "date": "2026-11-30",
+      "importance": "S",
       "labels": [
-        "低相关"
+        "交通",
+        "防灾"
       ],
       "source_label": "朝日新聞東京",
       "region": "tokyo",
-      "url": "https://www.asahi.com/articles/ASVCL4HCWVCLOXIE02CM.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261118004998_comm.jpg"
+      "url": "https://www.asahi.com/articles/ASVCZ3VPPVCZUTIL023M.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261130004462_comm.jpg"
     },
     {
-      "hash_id": "fa3ca9f6611c5878c3f2981e17399057",
-      "title": "巨木の鏡に何が映る？　ビルに囲まれた日比谷公園で小さな芸術祭",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "ac9c29b2deb252feabd1c40658ef5d05",
+      "title": "东京银座现非法“伪基站”，50分钟内致约9000部手机降频至2G，疑似发送440条诈骗短信",
+      "date": "2026-11-30",
+      "importance": "S",
       "labels": [
-        "低相关"
+        "防灾",
+        "交通",
+        "商业"
       ],
       "source_label": "朝日新聞東京",
       "region": "tokyo",
-      "url": "https://www.asahi.com/articles/ASVCL0VN3VCLUCVL01TM.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261118002088_comm.jpg"
+      "url": "https://www.asahi.com/articles/ASVCZ1R08VCZUTIL004M.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261130002364_comm.jpg"
     },
     {
-      "hash_id": "f02e123fc4ab7121be66eea048cad207",
-      "title": "ほぼ寝たきりの男性宅に放火か 介護担当の38歳会社員逮捕",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "d619618e48c27ff0afeb14f8cbfda13b",
+      "title": "JR总武快速线东京至千叶上下行列车暂停运行",
+      "date": "2026-11-30",
+      "importance": "S",
       "labels": [
-        "低相关"
+        "交通"
       ],
       "source_label": "NHK首都圏",
       "region": "tokyo",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78386",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261119de78386/20261119de78386_E0000003571_1_l.jpg"
-    },
-    {
-      "hash_id": "f4d7b7c807f1adfbb10c6338ba2c87c9",
-      "title": "外国人4人に資格外の業務させたか 人材派遣会社社長ら逮捕",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK首都圏",
-      "region": "tokyo",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78276",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261119de78276/20261119de78276_E0000191621_1_l.jpg"
-    },
-    {
-      "hash_id": "ed7e1bbdaab926ba6152a0a2aa75ccaf",
-      "title": "東京 葛飾区の7階建て集合住宅で火事 男性１人死亡",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK首都圏",
-      "region": "tokyo",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78120",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261119de78120/20261119de78120_E0000190745_1_l.jpg"
-    },
-    {
-      "hash_id": "5dbcb98019272c062f88f11bc7a4fae5",
-      "title": "審理に関与していない裁判官が判決に署名押印のミス 東京地裁",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK首都圏",
-      "region": "tokyo",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78122",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261119de78122/20261119de78122_E0000190780_1_l.jpg"
-    },
-    {
-      "hash_id": "8d49c567f4494eac4372379b29e50a03",
-      "title": "航空高専が前身の産技高専・荒川キャンパス　飛行機好きの学生集う",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "朝日新聞東京",
-      "region": "tokyo",
-      "url": "https://www.asahi.com/articles/ASVCL1DLWVCLOXIE03GM.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261118002349_comm.jpg"
-    },
-    {
-      "hash_id": "e41e438f790d3528f793c5e2b2334638",
-      "title": "海外での過労死防止へ遺族などが集会 国などに対策強化求める",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK首都圏",
-      "region": "tokyo",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261118de78022",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261118de78022/20261118de78022_E0000190403_1_l.jpg"
-    },
-    {
-      "hash_id": "0dd5521cf8d22804cee66c5a72c4e25b",
-      "title": "訪問介護先の女性の現金不正引き出しか 担当ヘルパーを逮捕",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK首都圏",
-      "region": "tokyo",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261118de77998",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261118de77998/20261118de77998_E0000190364_1_l.jpg"
-    },
-    {
-      "hash_id": "8f24fd01b8a129c1bc20c49305850053",
-      "title": "万引き被害防止会議でIT活用へ検討続く 警視庁や小売業者など",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK首都圏",
-      "region": "tokyo",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261118de77828",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261118de77828/20261118de77828_E0000189298_1_l.jpg"
-    },
-    {
-      "hash_id": "63f04ebc620987239eaef28a7f64b875",
-      "title": "相次ぐサイバー攻撃 都が中小企業への支援強化方針",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK首都圏",
-      "region": "tokyo",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261118de77809",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261118de77809/20261118de77809_E0000188936_1_l.jpg"
-    },
-    {
-      "hash_id": "355e8974323f2c90d439001c0341a8b4",
-      "title": "女性の店などで「800万円使った」　中野刺殺事件、逮捕の男が供述",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "朝日新聞東京",
-      "region": "tokyo",
-      "url": "https://www.asahi.com/articles/ASVCL0QF5VCLUTIL002M.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261118001836_comm.jpg"
-    },
-    {
-      "hash_id": "f90ae8c2a7059d93bcdbe2f87cba64f0",
-      "title": "ふるさと離れ、今は東京も「地元」　三社祭→ウズラとつながった縁",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "朝日新聞東京",
-      "region": "tokyo",
-      "url": "https://www.asahi.com/articles/ASVCJ3T7SVCJOXIE020M.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261116004404_comm.jpg"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83930",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83930/20261130de83930_E0000003961_1_l.jpg"
     }
   ],
   "hokkaido": [
     {
-      "hash_id": "ef0d3d181885a402b50592783542c790",
-      "title": "【速報】ミャンマー人労働者、農場関係者2人を告訴　京極の農場虐待疑惑",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "7ee5fd9830b736a869383658d4615133",
+      "title": "北海道带广警方逮捕一名涉嫌对初中女生实施非同意性行为的男子",
+      "date": "2026-11-30",
+      "importance": "S",
       "labels": [
-        "低相关"
+        "防灾",
+        "教育"
       ],
       "source_label": "北海道新聞",
       "region": "hokkaido",
-      "url": "https://www.hokkaido-np.co.jp/article/1411442/",
-      "image_url": "https://hola-1129.github.io/japan-assistant-pages/images/ef0d3d181885a402b50592783542c790.webp"
+      "url": "https://www.hokkaido-np.co.jp/article/1417835/",
+      "image_url": "https://hola-1129.github.io/japan-assistant-pages/images/7ee5fd9830b736a869383658d4615133.webp"
     },
     {
-      "hash_id": "1c8b91bbb09c395d337c3d04377235eb",
-      "title": "タイヤ盗、札幌圏で後絶たず　1～9月、過去5年で最多　価格高騰を背景に転売",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "5b95194893ebe443fe57a29e74c55a6d",
+      "title": "札幌市南区住宅火灾致2人死亡，其中一名女性被发现时已意识不清",
+      "date": "2026-11-30",
+      "importance": "S",
       "labels": [
-        "低相关"
+        "住宅",
+        "防灾"
       ],
       "source_label": "北海道新聞",
       "region": "hokkaido",
-      "url": "https://www.hokkaido-np.co.jp/article/1411427/",
-      "image_url": "https://hola-1129.github.io/japan-assistant-pages/images/1c8b91bbb09c395d337c3d04377235eb.webp"
+      "url": "https://www.hokkaido-np.co.jp/article/1417828/",
+      "image_url": "https://hola-1129.github.io/japan-assistant-pages/images/5b95194893ebe443fe57a29e74c55a6d.webp"
     },
     {
-      "hash_id": "5fe99fe4c8131a7073a93b94eaeeb946",
-      "title": "三菱大夕張鉄道　2027年カレンダー販売　廃止40年の節目に当時の姿を収録",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "473af79a178692f8e102ac5083968b9d",
+      "title": "逝世110周年：高松凌云——将无差别救治信念传承给下一代",
+      "date": "2026-11-30",
+      "importance": "B",
       "labels": [
-        "低相关"
-      ],
-      "source_label": "北海道新聞",
-      "region": "hokkaido",
-      "url": "https://www.hokkaido-np.co.jp/article/1411416/",
-      "image_url": "https://hola-1129.github.io/japan-assistant-pages/images/5fe99fe4c8131a7073a93b94eaeeb946.webp"
-    },
-    {
-      "hash_id": "ad85d69a1144cdc4d1f85f4f9eec21ed",
-      "title": "江差町の文芸誌「江さし草」終刊　最終の第２００号発売　半世紀の歩みに幕",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "北海道新聞",
-      "region": "hokkaido",
-      "url": "https://www.hokkaido-np.co.jp/article/1411415/",
-      "image_url": "https://hola-1129.github.io/japan-assistant-pages/images/ad85d69a1144cdc4d1f85f4f9eec21ed.webp"
-    },
-    {
-      "hash_id": "8557fe74f617b765d761401c1902c144",
-      "title": "岩見沢　ジン鍋アートミュージアム10周年　独自のジン鍋遺産17点を選定",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "北海道新聞",
-      "region": "hokkaido",
-      "url": "https://www.hokkaido-np.co.jp/article/1411413/",
-      "image_url": "https://hola-1129.github.io/japan-assistant-pages/images/8557fe74f617b765d761401c1902c144.webp"
-    },
-    {
-      "hash_id": "5dabbd060efd252ea0907f4190190343",
-      "title": "室蘭から洋上風力の可能性発信　人材育成や先進事例を北海道内外の専門家ら講演",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "北海道新聞",
-      "region": "hokkaido",
-      "url": "https://www.hokkaido-np.co.jp/article/1411409/",
-      "image_url": "https://hola-1129.github.io/japan-assistant-pages/images/5dabbd060efd252ea0907f4190190343.webp"
-    },
-    {
-      "hash_id": "a60b6b00e0bb736ead48f1623ce0f3f8",
-      "title": "【歯学部・歯学系】進学1位は立命館慶祥　2026年高校別ランキング　2位は札幌北と藤女子",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "北海道新聞",
-      "region": "hokkaido",
-      "url": "https://www.hokkaido-np.co.jp/article/1411363/",
-      "image_url": "https://hola-1129.github.io/japan-assistant-pages/images/a60b6b00e0bb736ead48f1623ce0f3f8.webp"
-    },
-    {
-      "hash_id": "f9b9c8fff1a89ccd796a8b2809a31e50",
-      "title": "北海が32年ぶり初戦突破　創志学園に7-5　野球の明治神宮大会開幕",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "北海道新聞",
-      "region": "hokkaido",
-      "url": "https://www.hokkaido-np.co.jp/article/1411365/",
-      "image_url": "https://hola-1129.github.io/japan-assistant-pages/images/f9b9c8fff1a89ccd796a8b2809a31e50.webp"
-    },
-    {
-      "hash_id": "5b21035fc1d2fdec27a35b2f8e8cf6c9",
-      "title": "道南でインフルエンザ流行中 函館市内は警報継続 感染対策を",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
+        "文化",
+        "教育"
       ],
       "source_label": "NHK北海道",
       "region": "hokkaido",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78453",
-      "image_url": "https://imgu.web.nhk/common/news/eyecatch/nhk-one-news_eyecatch-1280x720.png"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83934",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83934/20261130de83934_E0000226199_1_l.jpg"
     },
     {
-      "hash_id": "e0b2b795d67123036afcd5ff17f9daea",
-      "title": "ハクチョウ目線のカメラ　そこに映ったものとは？",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "d1dfa66e47c07c9dde69f687b932904c",
+      "title": "北见影像纪行：传承薄荷传统的紫苏蒸馏工艺",
+      "date": "2026-11-30",
+      "importance": "B",
       "labels": [
-        "低相关"
+        "文化",
+        "饮食",
+        "农业"
       ],
       "source_label": "NHK北海道",
       "region": "hokkaido",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78384",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261119de78384/20261119de78384_E0000191900_1_l.jpg"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83623",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83623/20261130de83623_E0000225578_1_l.jpg"
     },
     {
-      "hash_id": "9f5e7e8a3185129299f91572ebe7480c",
-      "title": "中学生が半導体を学ぶ 様似町",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "479f7c2a1999ada2ca0f48395012f2ee",
+      "title": "札幌清田高中发生火灾，学生一度紧急疏散",
+      "date": "2026-11-30",
+      "importance": "S",
       "labels": [
-        "低相关"
+        "教育",
+        "防灾"
       ],
       "source_label": "NHK北海道",
       "region": "hokkaido",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78432",
-      "image_url": "https://imgu.web.nhk/common/news/eyecatch/nhk-one-news_eyecatch-1280x720.png"
-    },
-    {
-      "hash_id": "2bd990cec7b3686b598ad9c8ea335f5b",
-      "title": "スピードスケートW杯第2戦を前に道東ゆかりの選手が調整 帯広",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK北海道",
-      "region": "hokkaido",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78372",
-      "image_url": "https://imgu.web.nhk/common/news/eyecatch/nhk-one-news_eyecatch-1280x720.png"
-    },
-    {
-      "hash_id": "1b8436cf27f586bcaa49c67044247497",
-      "title": "天然記念物シマフクロウ 繁殖のための巣箱設置",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK北海道",
-      "region": "hokkaido",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78367",
-      "image_url": "https://imgu.web.nhk/common/news/eyecatch/nhk-one-news_eyecatch-1280x720.png"
-    },
-    {
-      "hash_id": "c9c705ae642c7cdce54e60a3dd24be63",
-      "title": "道南 20日にかけて荒れた天気に 平地で積雪も",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK北海道",
-      "region": "hokkaido",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78363",
-      "image_url": "https://imgu.web.nhk/common/news/eyecatch/nhk-one-news_eyecatch-1280x720.png"
-    },
-    {
-      "hash_id": "6ecba78cf650888bb3c6d3814ba52f38",
-      "title": "日ロ首脳の意見交換 北方領土の元島民は領土交渉進展に期待",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK北海道",
-      "region": "hokkaido",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78322",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261119de78322/20261119de78322_E0000191631_1_l.jpg"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83872",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83872/20261130de83872_E0000225223_1_l.jpg"
     }
   ],
   "okinawa": [
     {
-      "hash_id": "2897ea77eb746f103c266fd4d1b4849b",
-      "title": "ひーぷーら出演　沖国大卒芸人が母校でステージ　21日、入場無料",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "2e7444f9688187cd83d0ce690ed31881",
+      "title": "冲绳出身服装设计师在好莱坞崭露头角，向高中生励志演讲",
+      "date": "2026-11-30",
+      "importance": "A",
       "labels": [
-        "低相关"
+        "教育",
+        "文化",
+        "艺术"
+      ],
+      "source_label": "NHK沖縄",
+      "region": "okinawa",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83803",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83803/20261130de83803_E0000224945_1_l.jpg"
+    },
+    {
+      "hash_id": "4a55e3b69e3a6e46096c939bd4616ffa",
+      "title": "冲绳北谷町咖啡馆“双层巴士”迎来开业35周年",
+      "date": "2026-11-29",
+      "importance": "A",
+      "labels": [
+        "文化",
+        "饮食",
+        "观光"
       ],
       "source_label": "朝日新聞沖縄",
       "region": "okinawa",
-      "url": "https://www.asahi.com/articles/ASVCL32Y9VCLDIFI01CM.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261118003729_comm.jpg"
+      "url": "https://www.asahi.com/articles/ASVCX3TRDVCXDIFI00FM.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261128003061_comm.jpg"
     },
     {
-      "hash_id": "0d0f051338f6983821354b69cb67a5c8",
-      "title": "沖縄 大規模災害時に医療拠点想定の海自補給艦が寄港",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "f4067bdb82f0fe70e28cd2cd4da1f2f1",
+      "title": "明年1月举办“冲绳花与食节”，面向全日本招募参展商",
+      "date": "2026-11-28",
+      "importance": "A",
       "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK沖縄",
-      "region": "okinawa",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78434",
-      "image_url": "https://imgu.web.nhk/common/news/eyecatch/nhk-one-news_eyecatch-1280x720.png"
-    },
-    {
-      "hash_id": "0e2359509a0d700309f8501148fecb3f",
-      "title": "嘉手納基地PFAS汚染問題で米軍“関係機関と緊密連携”",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK沖縄",
-      "region": "okinawa",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78424",
-      "image_url": "https://imgu.web.nhk/common/news/eyecatch/nhk-one-news_eyecatch-1280x720.png"
-    },
-    {
-      "hash_id": "93a5fb548b49143a20e0d5cfa5cae54c",
-      "title": "沖縄 児童たちが歌と募金で首里城復興を願う",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK沖縄",
-      "region": "okinawa",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78383",
-      "image_url": "https://imgu.web.nhk/common/news/eyecatch/nhk-one-news_eyecatch-1280x720.png"
-    },
-    {
-      "hash_id": "618062a90ed8bbf9f31efe1200192ebd",
-      "title": "沖縄 本部町産の養殖マグロで地域活性化へ",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK沖縄",
-      "region": "okinawa",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78205",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261119de78205/20261119de78205_E0000191502_1_l.jpg"
-    },
-    {
-      "hash_id": "5495f75ea4f26c9e7db962a11428fe06",
-      "title": "沖縄 中城村 世界の道化師が集まり地域で交流",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK沖縄",
-      "region": "okinawa",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261119de78202",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261119de78202/20261119de78202_E0000191557_1_l.jpg"
-    },
-    {
-      "hash_id": "78ec613b965ad8caaf62c29193e995ba",
-      "title": "首里城正殿一般公開に併せて玉陵と識名園を無料開放",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK沖縄",
-      "region": "okinawa",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261118de78055",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261118de78055/20261118de78055_E0000190905_1_l.jpg"
-    },
-    {
-      "hash_id": "910ac4d0f4f81f9c80f5e7d6fc0ade9a",
-      "title": "琉球の王よみがえれ　肖像画の修復続く九州国立博物館で報道公開",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
+        "观光",
+        "饮食",
+        "文化"
       ],
       "source_label": "朝日新聞沖縄",
       "region": "okinawa",
-      "url": "https://www.asahi.com/articles/ASVCL3D3LVCLTIPE00YM.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261118003986_comm.jpg"
+      "url": "https://www.asahi.com/articles/ASVCW2R46VCWDIFI018M.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261127003397_comm.jpg"
     },
     {
-      "hash_id": "b5ce4636c9f26e2fea0c3d410717e3c7",
-      "title": "首里城再建と欠かせない地域の力 光と影の歴史も",
-      "date": "2026-11-18",
-      "importance": "C",
+      "hash_id": "22ff6ff71f2ca7c2479ee3e45d1d6a90",
+      "title": "冲绳读谷村获赠“チビチリガマ集体自决”居民调查资料",
+      "date": "2026-11-30",
+      "importance": "B",
       "labels": [
-        "低相关"
+        "文化",
+        "教育"
       ],
       "source_label": "NHK沖縄",
       "region": "okinawa",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261118de78037",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261118de78037/20261118de78037_E0000190397_1_l.jpg"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83794",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83794/20261130de83794_E0000225012_1_l.jpg"
     },
     {
-      "hash_id": "1ece84fa58552edb8dbd1db869615853",
-      "title": "復元された首里城正殿の公開を前に修復中の「御後絵」報道公開",
-      "date": "2026-11-18",
-      "importance": "C",
+      "hash_id": "7c131bec52f770e7d5f632a2a68ef112",
+      "title": "DJ KOO在宫古岛蓝色海岸演绎《EZ DO DANCE》",
+      "date": "2026-11-30",
+      "importance": "A",
       "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK沖縄",
-      "region": "okinawa",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261118de77932",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261118de77932/20261118de77932_E0000188701_1_l.jpg"
-    },
-    {
-      "hash_id": "6dcc3aacf391dd943b4eab356da0571c",
-      "title": "うるま市出身・川平真也が仮契約　ヤクルト5位指名、155キロ右腕",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
+        "文化",
+        "艺术",
+        "观光"
       ],
       "source_label": "朝日新聞沖縄",
       "region": "okinawa",
-      "url": "https://www.asahi.com/articles/ASVCK2SWWVCKDIFI015M.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261117003173_comm.jpg"
-    },
-    {
-      "hash_id": "0c3bd2a48a74da00ae0086cb736936a1",
-      "title": "県天然記念物の琉球犬に5匹の赤ちゃん　恩納村ですくすく成長",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "朝日新聞沖縄",
-      "region": "okinawa",
-      "url": "https://www.asahi.com/articles/ASVCK2T39VCKDIFI016M.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261117003187_comm.jpg"
-    },
-    {
-      "hash_id": "352967b54ad0b1676b3015442321a2cd",
-      "title": "沖縄 保護された希少カタツムリ 野生復帰の背景は",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK沖縄",
-      "region": "okinawa",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261118de77694",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261118de77694/20261118de77694_E0000187551_1_l.jpg"
-    },
-    {
-      "hash_id": "a0ce71624bc1ea249a21a708fd4eb21c",
-      "title": "沖縄 首里城再建を記念して「江戸上り」の足跡たどる",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK沖縄",
-      "region": "okinawa",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261118de77686",
-      "image_url": "https://imgu.web.nhk/common/news/eyecatch/nhk-one-news_eyecatch-1280x720.png"
-    },
-    {
-      "hash_id": "47150d3efa60a818be58133dd064d69a",
-      "title": "沖縄 海外からのJICA研修員が石垣島の漁協を見学",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "NHK沖縄",
-      "region": "okinawa",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261118de77565",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261118de77565/20261118de77565_E0000187202_1_l.jpg"
+      "url": "https://www.asahi.com/articles/ASVCY2RW3VCYDIFI002M.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261129002591_comm.jpg"
     }
   ],
   "national": [
     {
-      "hash_id": "9746f3fcd84dfe5553119d5a31016575",
-      "title": "日中改善「一朝一夕にいかない」　自民小林政調会長",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "5f2e239860986aaccf4561b1f74d1015",
+      "title": "淡路「ONOKORO」主题公园今日闭园，41年历史落幕",
+      "date": "2026-11-30",
+      "importance": "A",
       "labels": [
-        "低相关"
+        "亲子",
+        "观光",
+        "市政"
+      ],
+      "source_label": "読売新聞",
+      "region": "japan_local",
+      "url": "https://www.yomiuri.co.jp/local/kansai/news/20261130-GYO1T00141/",
+      "image_url": "https://www.yomiuri.co.jp/media/2026/11/20261130-GYO1I00143-1.jpg?type=ogpw"
+    },
+    {
+      "hash_id": "269a4acf1ee1a3ba79840262a54696d3",
+      "title": "日本政府将支持防灾技术研发与实用化，助力灾害预测与抗震成本降低",
+      "date": "2026-11-30",
+      "importance": "S",
+      "labels": [
+        "防灾",
+        "市政"
       ],
       "source_label": "東京新聞",
       "region": "national",
-      "url": "https://www.tokyo-np.co.jp/article/529262",
+      "url": "https://www.tokyo-np.co.jp/article/531746",
       "image_url": "https://static.tokyo-np.co.jp/tokyo-np/images/logo_ogp.png"
     },
     {
-      "hash_id": "9d875eda4619bfc3de01542a918d8b74",
-      "title": "政府、過去の発言内容確認せず　陰謀論系配信者の広報起用巡り",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "fcefbc90f35778a3c861296075b8791b",
+      "title": "北海道职员涉嫌非法侵入及偷拍被逮捕",
+      "date": "2026-11-30",
+      "importance": "S",
       "labels": [
-        "低相关"
-      ],
-      "source_label": "東京新聞",
-      "region": "national",
-      "url": "https://www.tokyo-np.co.jp/article/529256",
-      "image_url": "https://static.tokyo-np.co.jp/tokyo-np/images/logo_ogp.png"
-    },
-    {
-      "hash_id": "ab331838cad82ce78992b7fe9b8d88d8",
-      "title": "最大１７０万件情報漏えい　ユニホーム販売会社",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "東京新聞",
-      "region": "national",
-      "url": "https://www.tokyo-np.co.jp/article/529285",
-      "image_url": "https://static.tokyo-np.co.jp/tokyo-np/images/logo_ogp.png"
-    },
-    {
-      "hash_id": "11fed1071b19482239b14d81be71ca4d",
-      "title": "東証続伸、終値は４１９円高　半導体関連銘柄に買い注文",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "東京新聞",
-      "region": "national",
-      "url": "https://www.tokyo-np.co.jp/article/529284",
-      "image_url": "https://static.tokyo-np.co.jp/image/article/size1/e/9/7/5/e97564f69833382b9305b3af490f2d01_1.jpg"
-    },
-    {
-      "hash_id": "9b9d9054ca81ebee920106c8521637d9",
-      "title": "音楽専門誌が２月号で休刊へ　「モーストリー・クラシック」",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "東京新聞",
-      "region": "national",
-      "url": "https://www.tokyo-np.co.jp/article/529263",
-      "image_url": "https://static.tokyo-np.co.jp/tokyo-np/images/logo_ogp.png"
-    },
-    {
-      "hash_id": "7214cb7826cc2b2811d2a64c8760da4d",
-      "title": "2人死亡ひき逃げ事故、容疑者の勤務先を家宅捜索　神奈川・海老名",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
+        "市政",
+        "防灾"
       ],
       "source_label": "朝日新聞",
       "region": "national",
-      "url": "http://www.asahi.com/articles/ASVCL7G17VCLULOB00SM.html?ref=rss",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261119000887_comm.jpg"
+      "url": "http://www.asahi.com/articles/ASVCZ3GVPVCZIIPE00MM.html?ref=rss",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261130004059_comm.jpg"
     },
     {
-      "hash_id": "24a58df672d2c134ab0dc3bd9d9d6215",
-      "title": "燃え残った部品が弾薬と接触、15秒後に発火　戦車暴発で防衛省発表",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "0f46d9ad0496008aa46b03c84fb2397b",
+      "title": "小岛瑠璃子朝食店遭质疑：2900日元定价过高、卫生存疑，形象修复遇阻",
+      "date": "2026-11-30",
+      "importance": "B",
       "labels": [
-        "低相关"
-      ],
-      "source_label": "朝日新聞",
-      "region": "national",
-      "url": "http://www.asahi.com/articles/ASVCM1121VCMUTIL00TM.html?ref=rss",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261119001720_comm.jpg"
-    },
-    {
-      "hash_id": "7f31a4622d10204ed10833e944f8e15b",
-      "title": "SNSで話題になる皇居への馬車列　車と選べるのに多くの大使が希望",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "朝日新聞",
-      "region": "national",
-      "url": "http://www.asahi.com/articles/ASVC23CX5VC2UTIL010M.html?ref=rss",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261104002489_comm.jpg"
-    },
-    {
-      "hash_id": "b67199bb2c97861f05c714bf631be29d",
-      "title": "死亡の男性、骨折60カ所以上　4年前の傷害致死容疑で20代男逮捕",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "朝日新聞",
-      "region": "national",
-      "url": "http://www.asahi.com/articles/ASVCM0CPGVCMTIPE009M.html?ref=rss",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261119001580_comm.jpg"
-    },
-    {
-      "hash_id": "93130aa09b2ac988a144950f7c0963a5",
-      "title": "愛子さまに新品種のラン、親子3代ゆかり　シンガポール「ラン外交」",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "朝日新聞",
-      "region": "national",
-      "url": "http://www.asahi.com/articles/ASVCL0GXWVCLUTIL01BM.html?ref=rss",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261119001805_comm.jpg"
-    },
-    {
-      "hash_id": "e94f4121cbb190978b8ae043f2ab1191",
-      "title": "｢成金趣味｣といわれる400億円のバブル遺産ホテル…予算30億円が膨張､ゼネコンなしで建てた｢狂気｣の舞台裏",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
+        "饮食",
+        "商业"
       ],
       "source_label": "東洋経済オンライン",
       "region": "national",
-      "url": "https://toyokeizai.net/articles/-/963505",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/d/4/1200xm/img_d41a0a754ca89da38611eaecc3cc7c9e618069.jpg"
+      "url": "https://toyokeizai.net/articles/-/966265",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/1/6/1200xm/img_167396634914893cd6aa4962cef100f9118268.jpg"
     },
     {
-      "hash_id": "5ceefafafa7c28ecf688e82b92be51cc",
-      "title": "家族3人で7018円､3歳以下はサラダバー無料…3世代の家族客でにぎわう｢ステーキのあさくま｣のファミリー向けの\"実力値\"",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "b43aa345f68618ce06cef92198867034",
+      "title": "65岁移居竹富岛的大学名誉教授： seniors有存款就该花，而非一味储蓄",
+      "date": "2026-11-30",
+      "importance": "B",
       "labels": [
-        "低相关"
+        "住宅",
+        "文化",
+        "教育"
       ],
       "source_label": "東洋経済オンライン",
       "region": "national",
-      "url": "https://toyokeizai.net/articles/-/964420",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/7/7/1200xm/img_7764592bbbd7fbe40e7ce16406935133788285.jpg"
-    },
-    {
-      "hash_id": "901bedf9177b73ca6ab1937aedfa57bc",
-      "title": "古くからの温泉街で異彩を放つ《400億のバブル遺産》…柱1本1億､金箔張りの天井を持つ｢宮殿ホテル｣に泊まってみた",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "東洋経済オンライン",
-      "region": "national",
-      "url": "https://toyokeizai.net/articles/-/963504",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/4/0/1200xm/img_4056dc308c8c442241f8b967f23a3e89207651.jpg"
-    },
-    {
-      "hash_id": "43ab611b7018a1dd893f31af9e22d047",
-      "title": "｢サラリーマンをなめんじゃねえよ｣高校中退の元暴走族長が一流企業に入社？ 漫画｢サラリーマン金太郎｣（第1巻 第1話）",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "東洋経済オンライン",
-      "region": "national",
-      "url": "https://toyokeizai.net/articles/-/964973",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/3/e/1200xm/img_3e3f87c2574a5e3585df9f73647c0ec4457808.jpg"
-    },
-    {
-      "hash_id": "336aeb2ea57574cb6842600c5695c5a0",
-      "title": "遂に紅白･白組から演歌歌手が消えた…三山ひろしのけん玉､水森かおりのドミノが物語る｢演歌を軽んじてきたNHK｣の罪",
-      "date": "2026-11-19",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "東洋経済オンライン",
-      "region": "national",
-      "url": "https://toyokeizai.net/articles/-/965180",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/0/1/1200xm/img_013d36925b51b385790966b8609ea256113191.jpg"
+      "url": "https://toyokeizai.net/articles/-/964384",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/1/9/1200xm/img_19858b8186f397d9c0e44cd253a55c0c763192.jpg"
     }
   ],
   "culture": [
     {
-      "hash_id": "443dd0f6c0a68aa69d16f9fe4c02abcc",
-      "title": "【今日のギフト】花畑をぎゅっと閉じ込めた。〈雨 ame art products〉のプリザーブドフラワー",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "ebbe46a4d1516af688dbea746fdb0be1",
+      "title": "陶艺家内田钢一推荐的有故事的器物：“铝制用品”",
+      "date": "2026-11-30",
+      "importance": "B",
       "labels": [
-        "低相关"
+        "文化",
+        "艺术",
+        "饮食"
       ],
       "source_label": "BRUTUS",
       "region": "culture",
-      "url": "https://brutus.jp/post-540351/",
-      "image_url": "https://media.brutus.jp/wp-content/uploads/2026/11/2bcb194e3efed5fb72ee5fe354bc930d.jpg"
+      "url": "https://brutus.jp/post-538581/",
+      "image_url": "https://media.brutus.jp/wp-content/uploads/2026/11/26d.jpg"
     },
     {
-      "hash_id": "2255ce5e8895965b2002e2e0e8642a27",
-      "title": "絵本作家きくちちきの初の大規模巡回展が開催中！",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "1eedb48784a7a3b93e6f63d7c2941e47",
+      "title": "日用品图鉴：道具造型师菅野有希子的私藏好物",
+      "date": "2026-11-30",
+      "importance": "B",
       "labels": [
-        "低相关"
+        "文化",
+        "艺术",
+        "住宅"
       ],
-      "source_label": "Casa BRUTUS",
+      "source_label": "BRUTUS",
       "region": "culture",
-      "url": "https://casabrutus.com/categories/culture/496099",
-      "image_url": "https://wp2022.casabrutus.com/wp-content/uploads/2026/11/1105awn2_1200.jpg"
+      "url": "https://brutus.jp/post-540265/",
+      "image_url": "https://media.brutus.jp/wp-content/uploads/2026/11/135139a8dc1c6c5d46b8a6ef539052cb-2.jpg"
     },
     {
-      "hash_id": "7d879975eb308465151823939677626c",
-      "title": "Girls in the City “supplement”／久保田紗友",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "f1decbc10c6fa5acb9de98393cde8850",
+      "title": "继承传奇老店咖喱屋的青年故事",
+      "date": "2026-11-29",
+      "importance": "B",
       "labels": [
-        "低相关"
+        "饮食",
+        "文化",
+        "商业"
       ],
       "source_label": "POPEYE",
       "region": "culture",
-      "url": "https://popeyemagazine.jp/post-300988/",
-      "image_url": "https://popeyemagazine.jp/wp-content/uploads/2026/11/000041120017-1-1200x630.jpg"
+      "url": "https://popeyemagazine.jp/post-299980/",
+      "image_url": "https://popeyemagazine.jp/wp-content/uploads/2026/10/LINE_ALBUM_vol.4_261026_2-1200x630.jpg"
     },
     {
-      "hash_id": "bf8bba578c8d1002f6dcb1a30ded61bb",
-      "title": "『グランド・セフト・オート VI』の憂鬱。",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "097dc0f839ce970039b3ca1662c490a5",
+      "title": "【第3期】竹井古德曼的读书推荐",
+      "date": "2026-11-28",
+      "importance": "B",
       "labels": [
-        "低相关"
+        "文化",
+        "教育"
       ],
       "source_label": "POPEYE",
       "region": "culture",
-      "url": "https://popeyemagazine.jp/post-301572/",
-      "image_url": "https://popeyemagazine.jp/wp-content/uploads/2026/11/image5_1200x600-1.jpg"
+      "url": "https://popeyemagazine.jp/post-302662/",
+      "image_url": "https://popeyemagazine.jp/wp-content/uploads/2026/11/2d181dca3379dc320b454c58f6e9ac11-1200x630.jpeg"
     },
     {
-      "hash_id": "a375f2586b3eca7af650dd589a761025",
-      "title": "グルマン温故知新：恵比寿〈焼鳥RICHARD〉正統派焼き鳥×西海岸食カルチャー",
-      "date": "2026-11-18",
-      "importance": "C",
+      "hash_id": "2180bbd52ba8c610050e1c68acae9f0e",
+      "title": "今日的礼物：森山大道全新拍摄照片印制的东京公厕专用卫生纸",
+      "date": "2026-11-30",
+      "importance": "A",
       "labels": [
-        "低相关"
+        "艺术",
+        "文化",
+        "观光"
       ],
       "source_label": "BRUTUS",
       "region": "culture",
-      "url": "https://brutus.jp/post-538027/",
-      "image_url": "https://media.brutus.jp/wp-content/uploads/2026/11/92101f0c38d0d6cc506ac3ec929e6366.jpg"
-    },
-    {
-      "hash_id": "cfff9e85e505ff11b830b64674c82408",
-      "title": "アーティスト・井上涼に聞いた、推しミュージアムの推しコレクション",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "BRUTUS",
-      "region": "culture",
-      "url": "https://brutus.jp/post-536526/",
-      "image_url": "https://media.brutus.jp/wp-content/uploads/2026/11/01.jpg"
-    },
-    {
-      "hash_id": "46bebc917f607b1f150f2d11d64af021",
-      "title": "世界の中心から外れた場所に佇む2人の男女。静かな恋の物語、映画『すべて真夜中の恋人たち』を岸井ゆきの × 岨手由貴子が語る",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "BRUTUS",
-      "region": "culture",
-      "url": "https://brutus.jp/post-536804/",
-      "image_url": "https://media.brutus.jp/wp-content/uploads/2026/11/OG-6.jpg"
-    },
-    {
-      "hash_id": "2a113003b9460a5e29feaadf79893aac",
-      "title": "「the TRUE DIARY show」第22回：写真家・題府基之",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "BRUTUS",
-      "region": "culture",
-      "url": "https://brutus.jp/post-531891/",
-      "image_url": "https://media.brutus.jp/wp-content/uploads/2026/10/the-TRUE-DIARY-show_OG-1.jpg"
-    },
-    {
-      "hash_id": "9ed7cf465cf928e8ce900d0ac5695f7a",
-      "title": "一本の線に、手仕事あり。〈NULABEL〉のワークシャツ：Brutus Best Bets",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "BRUTUS",
-      "region": "culture",
-      "url": "https://brutus.jp/post-539343/",
-      "image_url": "https://media.brutus.jp/wp-content/uploads/2026/11/6ae2e9f1ddec76d0f2a08fd15be4ac30.jpg"
-    },
-    {
-      "hash_id": "964d49a82ed1dfc9529542bce1eee226",
-      "title": "〈コンビニエンスウェア〉が手がける、24時間入手可能の最も身近なデザイン傘。",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "Casa BRUTUS",
-      "region": "culture",
-      "url": "https://casabrutus.com/categories/design/495261",
-      "image_url": "https://wp2022.casabrutus.com/wp-content/uploads/2027/11/1111umbrella_conveniencewear_ogp.jpg"
-    },
-    {
-      "hash_id": "361915caf5483e5c8afbcb2f78fd9801",
-      "title": "芦沢啓治とノーム・アーキテクツが描き出す、自然とものづくりの物語。〈カリモクケース〉による展覧会が開催中！",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "Casa BRUTUS",
-      "region": "culture",
-      "url": "https://casabrutus.com/categories/design/496713",
-      "image_url": "https://wp2022.casabrutus.com/wp-content/uploads/2027/11/1116karimokucase_ogp_012.jpg"
-    },
-    {
-      "hash_id": "3ce914648baaa662bdcd9c6a1ad83d89",
-      "title": "【#2】聴こえる、聴こえない",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "POPEYE",
-      "region": "culture",
-      "url": "https://popeyemagazine.jp/post-301385/",
-      "image_url": "https://popeyemagazine.jp/wp-content/uploads/2026/11/cd2a99a539f667f60314399e6b9777b4-1200x630.jpg"
-    },
-    {
-      "hash_id": "a9e4e0088c5cd8bbd8759da63afc1115",
-      "title": "【今日のギフト】存在感のあるサイズで多彩に活躍。〈Onawa〉のクリップ",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "BRUTUS",
-      "region": "culture",
-      "url": "https://brutus.jp/post-540348/",
-      "image_url": "https://media.brutus.jp/wp-content/uploads/2026/11/812a3626d0e0eae27a55d67c779ffaa7.jpg"
-    },
-    {
-      "hash_id": "2fe4a5566db1306c161aa0b16fd26eb9",
-      "title": "〈STELLA McCARTNEY〉と奈良美智が再びコラボレーション。ファッションとアートワークが融合！",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
-      ],
-      "source_label": "Casa BRUTUS",
-      "region": "culture",
-      "url": "https://casabrutus.com/categories/fashion/496261",
-      "image_url": "https://wp2022.casabrutus.com/wp-content/uploads/2026/11/12fridge11_1200.jpg"
+      "url": "https://brutus.jp/post-542886/",
+      "image_url": "https://media.brutus.jp/wp-content/uploads/2026/11/0e18de7c70a476ddae1b0c6bdbfe2e10.jpg"
     }
   ],
   "travel": [
     {
-      "hash_id": "af5050c40ea580dde16186b4ab841b1f",
-      "title": "磯村勇斗さん「広報室長」に　静岡土産こっこ「海外にも広めたい」",
-      "date": "2026-11-19",
-      "importance": "C",
+      "hash_id": "ca76968f3a6f24f6ca4468b6180c92af",
+      "title": "吸引外国人的四国朝圣之旅：'美好时光，结束令人伤感'",
+      "date": "2026-11-30",
+      "importance": "A",
       "labels": [
-        "低相关"
+        "观光",
+        "文化",
+        "饮食"
       ],
       "source_label": "朝日新聞 旅行",
       "region": "travel",
-      "url": "https://www.asahi.com/articles/ASVCL3W6DVCLUTPB00GM.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261118004620_comm.jpg"
+      "url": "https://www.asahi.com/articles/ASVCZ1RZMVCZPLXB00FM.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261130002432_comm.jpg"
     },
     {
-      "hash_id": "f5ed00fbeba4e8c73a6b5e750054ef99",
-      "title": "［続きを読む］",
-      "date": "2026-11-18",
-      "importance": "C",
+      "hash_id": "0635d4fc0a47e7629915d550308ad379",
+      "title": "上野动物园小熊猫母女“舔舔互动”暖人心：卡琳与鲁卡雨晨依偎嬉戏",
+      "date": "2026-11-30",
+      "importance": "A",
       "labels": [
-        "低相关"
+        "亲子",
+        "文化",
+        "观光"
       ],
-      "source_label": "朝日新聞 山",
+      "source_label": "朝日新聞 &Travel",
       "region": "travel",
-      "url": "https://www.asahi.com/articles/ASVBZ33H2VBZUOOB00GM.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261030003956_comm.jpg"
+      "url": "https://www.asahi.com/and/travel/article/17076387",
+      "image_url": "https://p.potaufeu.asahi.com/9f7e-p/picture/31603686/ca6ae29a61b4f8fc15b4e27d392a18dd.jpg"
     },
     {
-      "hash_id": "0c01832dc00c424139d2f5eb350414d5",
-      "title": "徳本峠からの穂高連峰は絶景　47年越しで見つめた「ゴジラの背」",
-      "date": "2026-11-18",
-      "importance": "C",
+      "hash_id": "7275904a2aaa8b628f5c9ae5707d2d4d",
+      "title": "高中生的家乡情结催生官方认证应援角色",
+      "date": "2026-11-29",
+      "importance": "A",
       "labels": [
-        "低相关"
-      ],
-      "source_label": "朝日新聞 山",
-      "region": "travel",
-      "url": "https://www.asahi.com/articles/ASVBZ33H2VBZUOOB00GM.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261030003956_comm.jpg"
-    },
-    {
-      "hash_id": "cecb44ccd1ed160fa17f88a1fb1fbd9c",
-      "title": "斜面を登るレアな石垣、他から転用した石　彦根城に潜む歴史ドラマ",
-      "date": "2026-11-18",
-      "importance": "C",
-      "labels": [
-        "低相关"
+        "文化",
+        "教育",
+        "市政"
       ],
       "source_label": "朝日新聞 旅行",
       "region": "travel",
-      "url": "https://www.asahi.com/articles/ASVCF0QWVVCFPTJB004M.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261113001425_comm.jpg"
+      "url": "https://www.asahi.com/articles/ASVCV0V4LVCVIIPE00ZM.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261126001684_comm.jpg"
+    },
+    {
+      "hash_id": "852cbbcc65f3d2908d90d738ecb608a7",
+      "title": "岩手县九户村营滑雪场运营45年后因雪少和长期亏损关闭",
+      "date": "2026-11-28",
+      "importance": "B",
+      "labels": [
+        "观光",
+        "体育",
+        "市政"
+      ],
+      "source_label": "朝日新聞 山",
+      "region": "travel",
+      "url": "https://www.asahi.com/articles/ASVCX2HVZVCXUJUB00LM.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261128002059_comm.jpg"
+    },
+    {
+      "hash_id": "acbf4251b031cbbd606b484851df67d4",
+      "title": "鹤田大坝水位下降显露砖造遗迹：曾木第二发电所",
+      "date": "2026-11-29",
+      "importance": "A",
+      "labels": [
+        "文化",
+        "观光"
+      ],
+      "source_label": "朝日新聞 旅行",
+      "region": "travel",
+      "url": "https://www.asahi.com/articles/ASVCT4DMTVCTPQIP013M.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261125005070_comm.jpg"
     }
   ]
 }
