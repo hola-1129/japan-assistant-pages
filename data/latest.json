@@ -1,6 +1,21 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "osaka": [
+    {
+      "hash_id": "c2dd8bc9f3f131bdb9b4bc289611642d",
+      "title": "日航开通大阪伊丹至带广新航线，撤除长距离航线限制",
+      "date": "2026-12-01",
+      "importance": "A",
+      "labels": [
+        "航空",
+        "交通",
+        "观光"
+      ],
+      "source_label": "朝日新聞大阪",
+      "region": "osaka",
+      "url": "https://www.asahi.com/articles/ASVD12W0PVD1PTIL00MM.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261201003944_comm.jpg"
+    },
     {
       "hash_id": "df3dd09b266bb9b812cd9e1b1b1dc332",
       "title": "和歌山县将举办“和歌山野味节”，开幕前举行试吃会",
@@ -17,66 +32,95 @@
       "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83819/20261130de83819_E0000225499_1_l.jpg"
     },
     {
-      "hash_id": "7711b605ee9f94caaa2dc1a434aedb27",
-      "title": "大阪丰中市小学发生250余人集体感染，疑为诺如病毒所致",
-      "date": "2026-11-30",
-      "importance": "S",
-      "labels": [
-        "教育",
-        "医疗",
-        "防灾"
-      ],
-      "source_label": "朝日新聞大阪",
-      "region": "osaka",
-      "url": "https://www.asahi.com/articles/ASVCZ3FDMVCZOXIE02DM.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261130003999_comm.jpg"
-    },
-    {
-      "hash_id": "76142b11e61716fa70f8e463bc849428",
-      "title": "PL学园将于2028年度停止招生，一个时代落幕",
-      "date": "2026-11-30",
+      "hash_id": "3020b35b4cc5855502f044a932cba231",
+      "title": "因“太闲了”而创业：近大25岁女生痴迷烤红薯，创立甜点公司",
+      "date": "2026-12-02",
       "importance": "B",
       "labels": [
-        "体育",
-        "教育",
-        "文化"
+        "饮食",
+        "生活方式",
+        "教育"
       ],
       "source_label": "朝日新聞大阪",
       "region": "osaka",
-      "url": "https://www.asahi.com/articles/ASVCZ2S8MVCZPTIL012M.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261130003255_comm.jpg"
+      "url": "https://www.asahi.com/articles/ASVCY2BW5VCYPTIL00SM.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261129002311_comm.jpg"
     },
     {
-      "hash_id": "092dbf994993827d1c29a96fc2961d1a",
-      "title": "奈良县香芝市民办幼儿园发生果冻窒息致死事故，市政府要求园方提交防复发措施报告",
-      "date": "2026-11-30",
+      "hash_id": "f852eea57f492190899357024ce82460",
+      "title": "大阪堺市集合住宅火灾致2人死亡，疑从1楼起火",
+      "date": "2026-12-02",
       "importance": "S",
       "labels": [
-        "亲子",
-        "教育",
+        "防灾",
+        "住宅"
+      ],
+      "source_label": "NHK大阪",
+      "region": "osaka",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de84881",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de84881/20261202de84881_E0000232520_1_l.jpg"
+    },
+    {
+      "hash_id": "62e1847eede129df942149c3419fb985",
+      "title": "大阪茨木市住宅火灾致1人死亡，疑为70多岁女住户",
+      "date": "2026-12-02",
+      "importance": "S",
+      "labels": [
+        "住宅",
         "防灾"
       ],
       "source_label": "NHK大阪",
       "region": "osaka",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83848",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83848/20261130de83848_E0000225407_1_l.jpg"
-    },
-    {
-      "hash_id": "6b17a4afdfdb9067c9b34a3e622ea161",
-      "title": "世界大师赛关西站倒计时半年：启用机器人吉祥物“斯弗拉”助力招募",
-      "date": "2026-11-30",
-      "importance": "A",
-      "labels": [
-        "体育",
-        "文化"
-      ],
-      "source_label": "朝日新聞大阪",
-      "region": "osaka",
-      "url": "https://www.asahi.com/articles/ASVCZ2HFWVCZPLFA00FM.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261130003029_comm.jpg"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de84777",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de84777/20261202de84777_E0000232582_1_l.jpg"
     }
   ],
   "tokyo": [
+    {
+      "hash_id": "95d8c19a78602ebb33c36b165879f668",
+      "title": "首里城朱红色调鸡尾酒「首里嗨」上市",
+      "date": "2026-12-02",
+      "importance": "A",
+      "labels": [
+        "饮食",
+        "文化",
+        "观光"
+      ],
+      "source_label": "朝日新聞東京",
+      "region": "tokyo",
+      "url": "https://www.asahi.com/articles/ASVD12TQKVD1DIFI010M.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261201003862_comm.jpg"
+    },
+    {
+      "hash_id": "249b867371fd36d80b9231e418843e19",
+      "title": "12月需特别警惕！用过期失物装饰的圣诞树在东京新宿亮相",
+      "date": "2026-12-01",
+      "importance": "A",
+      "labels": [
+        "节日",
+        "生活方式",
+        "亲子"
+      ],
+      "source_label": "NHK首都圏",
+      "region": "tokyo",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84386",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84386/20261201de84386_E0000230528_1_l.jpg"
+    },
+    {
+      "hash_id": "9e8e85f4435acb0a725e34e4c6601c76",
+      "title": "JR四谷站除草山羊结束勤务，粉丝送别",
+      "date": "2026-12-01",
+      "importance": "A",
+      "labels": [
+        "交通",
+        "文化",
+        "生活方式"
+      ],
+      "source_label": "NHK首都圏",
+      "region": "tokyo",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84411",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84411/20261201de84411_E0000230518_1_l.jpg"
+    },
     {
       "hash_id": "302833468ac5c97636b7b90c7a07c670",
       "title": "时隔7年重启‘炭火烤秋刀鱼会’，横滨・町田‘孩子之国’欢度秋日美食",
@@ -106,125 +150,131 @@
       "region": "tokyo",
       "url": "https://www.asahi.com/articles/ASVCY4GRFVCYUFEV002M.html",
       "image_url": "https://imgopt.asahi.com/ogp/AS20261129003948_comm.jpg"
-    },
-    {
-      "hash_id": "ac9c29b2deb252feabd1c40658ef5d05",
-      "title": "东京银座现非法“伪基站”，50分钟内致约9000部手机降频至2G，疑似发送440条诈骗短信",
-      "date": "2026-11-30",
-      "importance": "S",
-      "labels": [
-        "防灾",
-        "交通",
-        "商业"
-      ],
-      "source_label": "朝日新聞東京",
-      "region": "tokyo",
-      "url": "https://www.asahi.com/articles/ASVCZ1R08VCZUTIL004M.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261130002364_comm.jpg"
-    },
-    {
-      "hash_id": "d619618e48c27ff0afeb14f8cbfda13b",
-      "title": "JR总武快速线东京至千叶上下行列车暂停运行",
-      "date": "2026-11-30",
-      "importance": "S",
-      "labels": [
-        "交通"
-      ],
-      "source_label": "NHK首都圏",
-      "region": "tokyo",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83930",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83930/20261130de83930_E0000003961_1_l.jpg"
-    },
-    {
-      "hash_id": "89471456dbfaa2e6de045cb37016045b",
-      "title": "东京江户川区“超级堤防”建设现场向公众开放",
-      "date": "2026-11-30",
-      "importance": "S",
-      "labels": [
-        "防灾",
-        "市政",
-        "交通"
-      ],
-      "source_label": "NHK首都圏",
-      "region": "tokyo",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83867",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83867/20261130de83867_E0000225236_1_l.jpg"
     }
   ],
   "hokkaido": [
     {
-      "hash_id": "7ee5fd9830b736a869383658d4615133",
-      "title": "北海道带广警方逮捕一名涉嫌对初中女生实施非同意性行为的男子",
-      "date": "2026-11-30",
-      "importance": "S",
+      "hash_id": "a1d25b0dac6d769571ee20c4e7c5c08a",
+      "title": "奈井江町获日本体育厅表彰，成空知地区首个获奖地",
+      "date": "2026-12-02",
+      "importance": "A",
       "labels": [
-        "防灾",
-        "教育"
+        "体育",
+        "教育",
+        "市政"
       ],
       "source_label": "北海道新聞",
       "region": "hokkaido",
-      "url": "https://www.hokkaido-np.co.jp/article/1417835/",
-      "image_url": "https://hola-1129.github.io/japan-assistant-pages/images/7ee5fd9830b736a869383658d4615133.webp"
+      "url": "https://www.hokkaido-np.co.jp/article/1419267/",
+      "image_url": "https://hola-1129.github.io/japan-assistant-pages/images/a1d25b0dac6d769571ee20c4e7c5c08a.webp"
     },
     {
-      "hash_id": "5b95194893ebe443fe57a29e74c55a6d",
-      "title": "札幌市南区住宅火灾致2人死亡，其中一名女性被发现时已意识不清",
-      "date": "2026-11-30",
-      "importance": "S",
+      "hash_id": "e56d8c7d0818a28cb7eb8636c5a7d389",
+      "title": "拉皮达斯进驻带动千岁市酒店开业潮，2029年3月前将新增15家",
+      "date": "2026-12-02",
+      "importance": "A",
       "labels": [
-        "住宅",
-        "防灾"
+        "观光",
+        "商业",
+        "住宅"
       ],
       "source_label": "北海道新聞",
       "region": "hokkaido",
-      "url": "https://www.hokkaido-np.co.jp/article/1417828/",
-      "image_url": "https://hola-1129.github.io/japan-assistant-pages/images/5b95194893ebe443fe57a29e74c55a6d.webp"
+      "url": "https://www.hokkaido-np.co.jp/article/1419235/",
+      "image_url": "https://hola-1129.github.io/japan-assistant-pages/images/e56d8c7d0818a28cb7eb8636c5a7d389.webp"
     },
     {
-      "hash_id": "473af79a178692f8e102ac5083968b9d",
-      "title": "逝世110周年：高松凌云——将无差别救治信念传承给下一代",
-      "date": "2026-11-30",
-      "importance": "B",
+      "hash_id": "5c8d1199b4733626461e7b8a6bc3791f",
+      "title": "热衷于U15梯队排球的资深球迷阿部晃斗",
+      "date": "2026-12-02",
+      "importance": "A",
       "labels": [
-        "文化",
-        "教育"
+        "体育",
+        "教育",
+        "亲子"
       ],
-      "source_label": "NHK北海道",
+      "source_label": "北海道新聞",
       "region": "hokkaido",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83934",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83934/20261130de83934_E0000226199_1_l.jpg"
+      "url": "https://www.hokkaido-np.co.jp/article/1419176/",
+      "image_url": "https://hola-1129.github.io/japan-assistant-pages/images/5c8d1199b4733626461e7b8a6bc3791f.webp"
     },
     {
-      "hash_id": "d1dfa66e47c07c9dde69f687b932904c",
-      "title": "北见影像纪行：传承薄荷传统的紫苏蒸馏工艺",
-      "date": "2026-11-30",
-      "importance": "B",
+      "hash_id": "f3dd805745f3afa0df518258717f6cfc",
+      "title": "白老町在学校供餐中提供本地产蛤蜊",
+      "date": "2026-12-02",
+      "importance": "A",
       "labels": [
-        "文化",
+        "教育",
         "饮食",
         "农业"
       ],
       "source_label": "NHK北海道",
       "region": "hokkaido",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83623",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83623/20261130de83623_E0000225578_1_l.jpg"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85023",
+      "image_url": "https://imgu.web.nhk/common/news/eyecatch/nhk-one-news_eyecatch-1280x720.png"
     },
     {
-      "hash_id": "479f7c2a1999ada2ca0f48395012f2ee",
-      "title": "札幌清田高中发生火灾，学生一度紧急疏散",
-      "date": "2026-11-30",
-      "importance": "S",
+      "hash_id": "b98f6709294b9ec4aaa2be3118118a78",
+      "title": "留萌地区特产小麦“鲁鲁罗索”制成商品展销会",
+      "date": "2026-12-02",
+      "importance": "A",
       "labels": [
-        "教育",
-        "防灾"
+        "农业",
+        "饮食",
+        "观光"
       ],
       "source_label": "NHK北海道",
       "region": "hokkaido",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83872",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83872/20261130de83872_E0000225223_1_l.jpg"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85003",
+      "image_url": "https://imgu.web.nhk/common/news/eyecatch/nhk-one-news_eyecatch-1280x720.png"
     }
   ],
   "okinawa": [
+    {
+      "hash_id": "99d932c1189ead68febf60732aeff62a",
+      "title": "冲绳美丽海水族馆经济效应超1200亿日元，“小奥基”贡献显著",
+      "date": "2026-12-02",
+      "importance": "A",
+      "labels": [
+        "观光",
+        "教育",
+        "文化"
+      ],
+      "source_label": "NHK沖縄",
+      "region": "okinawa",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de84736",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de84736/20261202de84736_E0000231893_1_l.jpg"
+    },
+    {
+      "hash_id": "2d84e3bc20c5b24194d45fb3f7eb3397",
+      "title": "前早安少女组成员牧野真莉爱参加冲绳伊江岛家庭自行车骑行活动",
+      "date": "2026-12-01",
+      "importance": "A",
+      "labels": [
+        "观光",
+        "体育",
+        "亲子"
+      ],
+      "source_label": "朝日新聞沖縄",
+      "region": "okinawa",
+      "url": "https://www.asahi.com/articles/ASVCZ2TFTVCZDIFI012M.html",
+      "image_url": "https://imgopt.asahi.com/ogp/AS20261130003320_comm.jpg"
+    },
+    {
+      "hash_id": "398743151ea9d541b5f1cb0df09ccf0b",
+      "title": "冲绳石垣市举办奥运柔道金牌得主角田夏实特别指导课",
+      "date": "2026-12-01",
+      "importance": "A",
+      "labels": [
+        "体育",
+        "教育",
+        "文化"
+      ],
+      "source_label": "NHK沖縄",
+      "region": "okinawa",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84516",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84516/20261201de84516_E0000230800_1_l.jpg"
+    },
     {
       "hash_id": "2e7444f9688187cd83d0ce690ed31881",
       "title": "冲绳出身服装设计师在好莱坞崭露头角，向高中生励志演讲",
@@ -241,66 +291,67 @@
       "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83803/20261130de83803_E0000224945_1_l.jpg"
     },
     {
-      "hash_id": "4a55e3b69e3a6e46096c939bd4616ffa",
-      "title": "冲绳北谷町咖啡馆“双层巴士”迎来开业35周年",
-      "date": "2026-11-29",
-      "importance": "A",
+      "hash_id": "a53cdbc20bf82c65c5ff15d41e1ebee9",
+      "title": "冲绳县将从明年起完善儿童在线诊疗体系",
+      "date": "2026-12-01",
+      "importance": "S",
       "labels": [
-        "文化",
-        "饮食",
-        "观光"
-      ],
-      "source_label": "朝日新聞沖縄",
-      "region": "okinawa",
-      "url": "https://www.asahi.com/articles/ASVCX3TRDVCXDIFI00FM.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261128003061_comm.jpg"
-    },
-    {
-      "hash_id": "22ff6ff71f2ca7c2479ee3e45d1d6a90",
-      "title": "冲绳读谷村获赠“チビチリガマ集体自决”居民调查资料",
-      "date": "2026-11-30",
-      "importance": "B",
-      "labels": [
-        "文化",
-        "教育"
+        "医疗",
+        "教育",
+        "亲子"
       ],
       "source_label": "NHK沖縄",
       "region": "okinawa",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83794",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83794/20261130de83794_E0000225012_1_l.jpg"
-    },
-    {
-      "hash_id": "7c131bec52f770e7d5f632a2a68ef112",
-      "title": "DJ KOO在宫古岛蓝色海岸演绎《EZ DO DANCE》",
-      "date": "2026-11-30",
-      "importance": "A",
-      "labels": [
-        "文化",
-        "艺术",
-        "观光"
-      ],
-      "source_label": "朝日新聞沖縄",
-      "region": "okinawa",
-      "url": "https://www.asahi.com/articles/ASVCY2RW3VCYDIFI002M.html",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261129002591_comm.jpg"
-    },
-    {
-      "hash_id": "fe80634b6ebe20ba69dd22272952e442",
-      "title": "首届冲绳全岛摄影节在全县16个场地举办",
-      "date": "2026-11-30",
-      "importance": "A",
-      "labels": [
-        "文化",
-        "艺术",
-        "观光"
-      ],
-      "source_label": "NHK沖縄",
-      "region": "okinawa",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83789",
-      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83789/20261130de83789_E0000225886_1_l.jpg"
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84475",
+      "image_url": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84475/20261201de84475_E0000228964_1_l.jpg"
     }
   ],
   "national": [
+    {
+      "hash_id": "ef867f500c8d9a6b12ba72291f068087",
+      "title": "阪神大地震追悼活动“1·17集会”征集灯笼文字，截至1月5日",
+      "date": "2026-12-02",
+      "importance": "A",
+      "labels": [
+        "节日",
+        "文化",
+        "防灾"
+      ],
+      "source_label": "読売新聞",
+      "region": "japan_local",
+      "url": "https://www.yomiuri.co.jp/local/kansai/news/20261202-GYO1T00132/",
+      "image_url": "https://www.yomiuri.co.jp/media/2026/12/20261202-GYO1I00133-1.jpg?type=ogp"
+    },
+    {
+      "hash_id": "1cb3379ef65ed1726c6f4e119730bcb0",
+      "title": "视障人士通过“对话”拓展想象欣赏艺术：听多人观点很有趣",
+      "date": "2026-12-02",
+      "importance": "A",
+      "labels": [
+        "文化",
+        "艺术",
+        "教育"
+      ],
+      "source_label": "読売新聞",
+      "region": "japan_local",
+      "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261202-GYS1T00135/",
+      "image_url": "https://www.yomiuri.co.jp/media/2026/12/20261202-GYS1I00136-1.jpg?type=ogp"
+    },
+    {
+      "hash_id": "04a7f6b7f551ca7f01c78be36f90ba95",
+      "title": "大相扑九州场所热销豚骨风味“tonko-chanco”火锅，中村学园大学研发兼顾健康",
+      "date": "2026-12-02",
+      "importance": "A",
+      "labels": [
+        "饮食",
+        "教育",
+        "文化"
+      ],
+      "source_label": "読売新聞",
+      "region": "japan_local",
+      "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261202-GYS1T00039/",
+      "image_url": "https://www.yomiuri.co.jp/media/2026/12/20261202-GYS1I00040-1.jpg?type=ogp"
+    },
     {
       "hash_id": "5f2e239860986aaccf4561b1f74d1015",
       "title": "淡路「ONOKORO」主题公园今日闭园，41年历史落幕",
@@ -317,64 +368,82 @@
       "image_url": "https://www.yomiuri.co.jp/media/2026/11/20261130-GYO1I00143-1.jpg?type=ogpw"
     },
     {
-      "hash_id": "269a4acf1ee1a3ba79840262a54696d3",
-      "title": "日本政府将支持防灾技术研发与实用化，助力灾害预测与抗震成本降低",
-      "date": "2026-11-30",
-      "importance": "S",
-      "labels": [
-        "防灾",
-        "市政"
-      ],
-      "source_label": "東京新聞",
-      "region": "national",
-      "url": "https://www.tokyo-np.co.jp/article/531746",
-      "image_url": "https://static.tokyo-np.co.jp/tokyo-np/images/logo_ogp.png"
-    },
-    {
-      "hash_id": "fcefbc90f35778a3c861296075b8791b",
-      "title": "北海道职员涉嫌非法侵入及偷拍被逮捕",
-      "date": "2026-11-30",
-      "importance": "S",
-      "labels": [
-        "市政",
-        "防灾"
-      ],
-      "source_label": "朝日新聞",
-      "region": "national",
-      "url": "http://www.asahi.com/articles/ASVCZ3GVPVCZIIPE00MM.html?ref=rss",
-      "image_url": "https://imgopt.asahi.com/ogp/AS20261130004059_comm.jpg"
-    },
-    {
-      "hash_id": "0f46d9ad0496008aa46b03c84fb2397b",
-      "title": "小岛瑠璃子朝食店遭质疑：2900日元定价过高、卫生存疑，形象修复遇阻",
-      "date": "2026-11-30",
+      "hash_id": "0cc5d3920cbef003ada1baa590f32a38",
+      "title": "今年的餐桌新风潮：“背德美食”象征节俭下的“张弛消费”",
+      "date": "2026-12-02",
       "importance": "B",
       "labels": [
         "饮食",
+        "生活方式",
         "商业"
       ],
-      "source_label": "東洋経済オンライン",
+      "source_label": "東京新聞",
       "region": "national",
-      "url": "https://toyokeizai.net/articles/-/966265",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/1/6/1200xm/img_167396634914893cd6aa4962cef100f9118268.jpg"
-    },
-    {
-      "hash_id": "b43aa345f68618ce06cef92198867034",
-      "title": "65岁移居竹富岛的大学名誉教授： seniors有存款就该花，而非一味储蓄",
-      "date": "2026-11-30",
-      "importance": "B",
-      "labels": [
-        "住宅",
-        "文化",
-        "教育"
-      ],
-      "source_label": "東洋経済オンライン",
-      "region": "national",
-      "url": "https://toyokeizai.net/articles/-/964384",
-      "image_url": "https://tk.ismcdn.jp/mwimgs/1/9/1200xm/img_19858b8186f397d9c0e44cd253a55c0c763192.jpg"
+      "url": "https://www.tokyo-np.co.jp/article/532191",
+      "image_url": "https://static.tokyo-np.co.jp/tokyo-np/images/logo_ogp.png"
     }
   ],
   "culture": [
+    {
+      "hash_id": "f02977d43d4988ae92b7076627a52e9c",
+      "title": "蒙口、加拿大鹅、始祖鸟：保暖与设计兼备的5款高端羽绒服推荐",
+      "date": "2026-12-02",
+      "importance": "A",
+      "labels": [
+        "时尚",
+        "生活方式",
+        "饮食"
+      ],
+      "source_label": "Esquire 日本版",
+      "region": "culture",
+      "url": "https://www.esquire.com/jp/fashion/fashion-items-catalog/g74382923/best-puffer-jackets-men/",
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/ba1377de-a7d6-4363-8181-684346e72100.jpg"
+    },
+    {
+      "hash_id": "94890e7d58861b22ec5e04c202112604",
+      "title": "吉祥寺居民挚爱的宝藏披萨店：将纽约披萨引入日本的TONY’s PIZZA",
+      "date": "2026-12-01",
+      "importance": "A",
+      "labels": [
+        "饮食",
+        "文化",
+        "生活方式"
+      ],
+      "source_label": "Hanako",
+      "region": "culture",
+      "url": "https://hanako.tokyo/food/523144/",
+      "image_url": "https://img.hanako.tokyo/2026/11/25020153/c96985edcc859510d6a2a959f4a6921a.jpg"
+    },
+    {
+      "hash_id": "0383769dce8ea3807787ec4858413ec9",
+      "title": "民艺风格的高完成度：映照墨西哥传统的「亡灵节」人形瓶装龙舌兰酒【附鸡尾酒配方】",
+      "date": "2026-12-01",
+      "importance": "A",
+      "labels": [
+        "文化",
+        "饮食",
+        "生活方式"
+      ],
+      "source_label": "Casa BRUTUS",
+      "region": "culture",
+      "url": "https://casabrutus.com/categories/food/496385",
+      "image_url": "https://wp2022.casabrutus.com/wp-content/uploads/2027/11/1108sakebottle_10sen_ogp_06.jpg"
+    },
+    {
+      "hash_id": "ee7c05ed601c9b655f96a6ead86d18be",
+      "title": "静谧烧瓶造型清酒瓶：简约却极具存在感的《いいちこ》系列【附鸡尾酒配方】",
+      "date": "2026-11-30",
+      "importance": "A",
+      "labels": [
+        "饮食",
+        "生活方式",
+        "时尚"
+      ],
+      "source_label": "Casa BRUTUS",
+      "region": "culture",
+      "url": "https://casabrutus.com/categories/food/496332",
+      "image_url": "https://wp2022.casabrutus.com/wp-content/uploads/2027/11/1108sakebottle_10sen_ogp_09.jpg"
+    },
     {
       "hash_id": "b1a3a0f4a8fda57e67478a6034f72fc6",
       "title": "宅配で楽しめる「迷人黄油三明治」四款推荐／搞笑艺人田边智加的甜点力荐",
@@ -388,143 +457,83 @@
       "region": "culture",
       "url": "https://hanako.tokyo/food/522815/",
       "image_url": "https://img.hanako.tokyo/2026/11/27144758/70A8910ff.jpg"
-    },
-    {
-      "hash_id": "9484468e586d48142e6a665ba6b5b633",
-      "title": "共享度假屋品牌「SANU」正式进军关西，淡路岛落成芦泽启治设计的绝景别墅",
-      "date": "2026-11-30",
-      "importance": "A",
-      "labels": [
-        "观光",
-        "住宅",
-        "生活方式"
-      ],
-      "source_label": "Casa BRUTUS",
-      "region": "culture",
-      "url": "https://casabrutus.com/categories/architecture/495991",
-      "image_url": "https://wp2022.casabrutus.com/wp-content/uploads/2026/11/1103sanu_1200.jpg"
-    },
-    {
-      "hash_id": "170920ddfee3093ac8ea8194e81250be",
-      "title": "日本酒品牌「福司酒造」推出熊形酒瓶清酒《ポンエペレ》，名称源自阿伊努语“小熊”",
-      "date": "2026-11-29",
-      "importance": "A",
-      "labels": [
-        "文化",
-        "饮食",
-        "生活方式"
-      ],
-      "source_label": "Casa BRUTUS",
-      "region": "culture",
-      "url": "https://casabrutus.com/categories/food/496328",
-      "image_url": "https://wp2022.casabrutus.com/wp-content/uploads/2027/11/1108sakebottle_10sen_ogp_08.jpg"
-    },
-    {
-      "hash_id": "ebbe46a4d1516af688dbea746fdb0be1",
-      "title": "陶艺家内田钢一推荐的有故事的器物：“铝制用品”",
-      "date": "2026-11-30",
-      "importance": "B",
-      "labels": [
-        "文化",
-        "艺术",
-        "饮食"
-      ],
-      "source_label": "BRUTUS",
-      "region": "culture",
-      "url": "https://brutus.jp/post-538581/",
-      "image_url": "https://media.brutus.jp/wp-content/uploads/2026/11/26d.jpg"
-    },
-    {
-      "hash_id": "1eedb48784a7a3b93e6f63d7c2941e47",
-      "title": "日用品图鉴：道具造型师菅野有希子的私藏好物",
-      "date": "2026-11-30",
-      "importance": "B",
-      "labels": [
-        "文化",
-        "艺术",
-        "住宅"
-      ],
-      "source_label": "BRUTUS",
-      "region": "culture",
-      "url": "https://brutus.jp/post-540265/",
-      "image_url": "https://media.brutus.jp/wp-content/uploads/2026/11/135139a8dc1c6c5d46b8a6ef539052cb-2.jpg"
     }
   ],
   "travel": [
     {
-      "hash_id": "fa53364d9083ee2f7e0afdedb88b5b16",
-      "title": "日光鬼怒川酒店三日月举办“冬季奢华蟹祭”",
-      "date": "2026-11-30",
+      "hash_id": "adaf7dfe56404606c61576af16052c5a",
+      "title": "夏威夷人气伴手礼「火奴鲁鲁饼干」登陆大丸东京店限时快闪",
+      "date": "2026-12-02",
       "importance": "A",
       "labels": [
         "观光",
         "饮食",
-        "生活方式"
+        "商业"
       ],
       "source_label": "トラベル Watch",
       "region": "travel",
-      "url": "https://travel.watch.impress.co.jp/docs/news/2160537.html",
-      "image_url": "https://travel.watch.impress.co.jp/img/trw/list/2160/537/01.jpg"
+      "url": "https://travel.watch.impress.co.jp/docs/news/2161274.html",
+      "image_url": "https://travel.watch.impress.co.jp/img/trw/list/2161/274/01.jpg"
     },
     {
-      "hash_id": "dc9e1fc2b6ba489f51baf09951e294b9",
-      "title": "青梅市12月6日举行“奥多摩溪谷接力赛”，奥多摩街道、青梅街道等实施交通管制",
-      "date": "2026-11-30",
+      "hash_id": "2ee72bbd5569589a354c514a17ac7426",
+      "title": "京成电铁公布2026年除夕至2027年元旦临时时刻表，开通“成田山开运号”特急及柴又线增班",
+      "date": "2026-12-02",
       "importance": "A",
       "labels": [
         "交通",
         "观光",
-        "体育"
+        "节日"
       ],
       "source_label": "トラベル Watch",
       "region": "travel",
-      "url": "https://travel.watch.impress.co.jp/docs/news/2160503.html",
-      "image_url": "https://travel.watch.impress.co.jp/img/trw/list/2160/503/01.jpg"
+      "url": "https://travel.watch.impress.co.jp/docs/news/2161256.html",
+      "image_url": "https://travel.watch.impress.co.jp/img/trw/list/2161/256/00.jpg"
     },
     {
-      "hash_id": "3c872286988ce2e8f985eb6ad1e8999b",
-      "title": "全日空12月3日起将纽约JFK机场起降航站转至新T6航站楼",
-      "date": "2026-11-30",
+      "hash_id": "48ab210080eda7d6963a4adb23b1e376",
+      "title": "JAL旅行社启动“九州复兴支援折扣”熊本县第二轮销售",
+      "date": "2026-12-02",
+      "importance": "A",
+      "labels": [
+        "观光",
+        "交通",
+        "生活方式"
+      ],
+      "source_label": "TRAICY",
+      "region": "travel",
+      "url": "https://www.traicy.com/posts/20261202394252/",
+      "image_url": "https://www.traicy.com/wp-content/uploads/2026/09/jalpak_kyusyu.jpg"
+    },
+    {
+      "hash_id": "d89fb700b3c75d84793b8cdceb450e77",
+      "title": "2026年全球机场排名出炉：羽田维持第三，芝加哥跃升至第二，迪拜受中东局势影响退至第四",
+      "date": "2026-12-02",
       "importance": "A",
       "labels": [
         "航空",
-        "交通",
-        "观光"
-      ],
-      "source_label": "TRAICY",
-      "region": "travel",
-      "url": "https://www.traicy.com/posts/20261130392203/",
-      "image_url": "https://www.traicy.com/wp-content/uploads/2024/11/JFK_T6.jpg"
-    },
-    {
-      "hash_id": "4c071b9e7fcd2d311a537b808d57d7a5",
-      "title": "じゃらん网12月1日10时重启“九州复兴支援折扣”福冈县销售",
-      "date": "2026-11-30",
-      "importance": "A",
-      "labels": [
         "观光",
-        "交通",
-        "生活方式"
-      ],
-      "source_label": "TRAICY",
-      "region": "travel",
-      "url": "https://www.traicy.com/posts/20261130392178/",
-      "image_url": "https://www.traicy.com/wp-content/uploads/2026/09/jalan_kumamoto.jpg"
-    },
-    {
-      "hash_id": "c52b785ff7637720ed63cbe43ca85fc6",
-      "title": "JTB推出新干线手提行李当日配送服务「LUGGAGE EXPRESS」，助力“轻装观光”并大幅减轻酒店前台负担",
-      "date": "2026-11-30",
-      "importance": "A",
-      "labels": [
-        "观光",
-        "交通",
-        "生活方式"
+        "交通"
       ],
       "source_label": "トラベルボイス",
       "region": "travel",
-      "url": "https://www.travelvoice.jp/20261130-160919",
-      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2026/11/34d469fd-37df-49a8-9b8c-694529cbc7c8.JPG"
+      "url": "https://www.travelvoice.jp/20261202-160950",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2022/01/717bb505-e235-4395-af8f-127c8abd33be.jpg"
+    },
+    {
+      "hash_id": "13423121b66901cbe138df77055a97f5",
+      "title": "欧盟就免费旅行证件预提交App达成临时协议，日本人亦可使用以缩短边境审查等待时间",
+      "date": "2026-12-02",
+      "importance": "A",
+      "labels": [
+        "交通",
+        "观光",
+        "航空"
+      ],
+      "source_label": "トラベルボイス",
+      "region": "travel",
+      "url": "https://www.travelvoice.jp/20261202-160952",
+      "image_url": "https://www.travelvoice.jp/wp-content/uploads/2019/06/airplane_in_cappuccino.jpg"
     }
   ],
   "tech": [
@@ -618,9 +627,9 @@
       "image_url": "https://realsound.jp/wp-content/uploads/2026/11/20261130-matsuoka-99.jpeg"
     },
     {
-      "hash_id": "214c6a8799052c23836e49049f70a7df",
-      "title": "北谷達也双专辑《DEKAI》与《PURE》：以感叹号直面矛盾的自我",
-      "date": "2026-11-30",
+      "hash_id": "7096ae652fe1153935e3a62e3e35429b",
+      "title": "FANTASTICS举办新曲《Echoes》发售活动，成员分享“直击心灵的话语”",
+      "date": "2026-12-02",
       "importance": "A",
       "labels": [
         "音乐",
@@ -628,41 +637,13 @@
       ],
       "source_label": "Real Sound 音楽",
       "region": "pop",
-      "url": "https://realsound.jp/2026/11/post-2599287.html",
-      "image_url": "https://realsound.jp/wp-content/uploads/2026/11/20261130-kitanitatsuya-99.jpg"
+      "url": "https://realsound.jp/2026/12/post-2601125.html",
+      "image_url": "https://realsound.jp/wp-content/uploads/2026/12/20261202-fantastics-99.jpg"
     },
     {
-      "hash_id": "f91d574b61463a737c5cc01b81b37a7b",
-      "title": "《BEST ARTIST 2026》上演STARTO旗下9组艺人经典歌曲混编舞台，传承与个性交相辉映",
-      "date": "2026-11-30",
-      "importance": "A",
-      "labels": [
-        "音乐",
-        "文化"
-      ],
-      "source_label": "Real Sound 音楽",
-      "region": "pop",
-      "url": "https://realsound.jp/2026/11/post-2599436.html",
-      "image_url": "https://realsound.jp/wp-content/uploads/2026/11/20261120-starto-99.jpeg"
-    },
-    {
-      "hash_id": "21fc094106559e9ebfd2a4caea8b0ef8",
-      "title": "草彅刚主演舞台剧《阿尔图罗·威的兴隆》2027年5月起在东京、大阪上演",
-      "date": "2026-11-30",
-      "importance": "A",
-      "labels": [
-        "文化",
-        "艺术"
-      ],
-      "source_label": "Real Sound 映画",
-      "region": "pop",
-      "url": "https://realsound.jp/movie/2026/12/post-2599102.html",
-      "image_url": "https://realsound.jp/wp-content/uploads/2026/12/20261130-ui-02.jpg"
-    },
-    {
-      "hash_id": "12e054fc0f5e9862b8fbdb164fd2951f",
-      "title": "《南田南律师是天才肌》第7集：芦田爱菜演绎亲子裂痕与告白名场面",
-      "date": "2026-11-30",
+      "hash_id": "318ab46e5dfdd610e23cd4fd86e09c55",
+      "title": "M!LK吉田仁人主演日剧《刚才你说“余生”了？》饰演17岁年轻下属",
+      "date": "2026-12-02",
       "importance": "A",
       "labels": [
         "影视",
@@ -670,8 +651,37 @@
       ],
       "source_label": "Real Sound 映画",
       "region": "pop",
-      "url": "https://realsound.jp/movie/2026/11/post-2599531.html",
-      "image_url": "https://realsound.jp/wp-content/uploads/2026/11/20261201-minamidaminami-10.jpeg"
+      "url": "https://realsound.jp/movie/2026/12/post-2601580.html",
+      "image_url": "https://realsound.jp/wp-content/uploads/2026/12/20261202-yosei-99.jpeg"
+    },
+    {
+      "hash_id": "d80b8fa099f1f8d750abb1792262fe67",
+      "title": "晨间剧《布拉萨姆》第48集：松本穗香与伊东苍演技闪耀，叩问“自我实现”的时代价值",
+      "date": "2026-12-02",
+      "importance": "A",
+      "labels": [
+        "影视",
+        "文化"
+      ],
+      "source_label": "Real Sound 映画",
+      "region": "pop",
+      "url": "https://realsound.jp/movie/2026/12/post-2601178.html",
+      "image_url": "https://realsound.jp/wp-content/uploads/2026/12/20261202-blossom-99.jpeg"
+    },
+    {
+      "hash_id": "a29a7b7d8e311061318e0d51bb5bc010",
+      "title": "动画《盗掘王》在哪些平台可观看？全12集见放题平台及声优信息汇总",
+      "date": "2026-12-02",
+      "importance": "A",
+      "labels": [
+        "动漫",
+        "影视",
+        "文化"
+      ],
+      "source_label": "アニメ!アニメ!",
+      "region": "pop",
+      "url": "https://animeanime.jp/article/2026/12/02/105290.html",
+      "image_url": "https://animeanime.jp/imgs/ogp_f/962694.jpg"
     }
   ]
 }
