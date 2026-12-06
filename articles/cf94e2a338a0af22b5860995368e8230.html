@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  
+  <title>ZOZO泄露1506家合作方银行账户信息，开发环境未对交易方及员工数据脱敏 — 日本生活情报</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta property="og:image" content="https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003745/10013844/2048">
+  
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../index.html" class="back-link">← 返回首页</a>
+    <div class="site-logo">
+      <span class="logo-jp">日本</span>
+      <span class="logo-zh">生活情报</span>
+    </div>
+  </div>
+  <div class="header-divider"></div>
+</header>
+
+<main class="article-main">
+  
+  
+  
+  
+  
+
+  <article class="article-detail">
+
+    
+    <div class="article-hero">
+      <img class="article-hero-img" src="https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003745/10013844/2048" alt="ZOZO泄露1506家合作方银行账户信息，开发环境未对交易方及员工数据脱敏" loading="lazy"
+           onerror="this.closest('.article-hero').style.display='none'">
+    </div>
+    
+
+    <div class="article-header">
+      <div class="article-meta-row">
+        <span class="imp-badge imp-s">S</span>
+        <span class="art-date">2026-12-04</span>
+        <span class="source-tag">ITmedia NEWS</span>
+        
+        <span class="region-tag"></span>
+      </div>
+
+      <h1 class="article-title">ZOZO泄露1506家合作方银行账户信息，开发环境未对交易方及员工数据脱敏</h1>
+
+      
+      <p class="article-lead">ZOZO确认其开发环境数据库泄露3324家交易方基础信息，其中1506家的银行账号、户名等付款信息亦遭泄露。</p>
+      
+
+      <div class="article-labels">
+        
+        <span class="label-chip">科技</span>
+        
+        <span class="label-chip">商业</span>
+        
+        <span class="label-chip">数码</span>
+        
+      </div>
+    </div>
+
+    <div class="article-divider"></div>
+
+    
+    <div class="article-section">
+      <span class="section-label">全文中译</span>
+      
+      <p class="section-body">ZOZO公司于12月4日宣布，其电商平台ZOZOTOWN开发环境数据库中存储的交易方及员工信息存在泄露或疑似泄露情况。该公司此前在11月27日已通报最多594万笔订单信息可能泄露，后续调查又发现新增泄露事件。</p>
+      
+      <p class="section-body">新确认泄露的信息包括3324家交易方的公司名称（或商号）、地址、电话及传真号码等；其中1506家的金融机构代码、银行账号、账户名义人等付款信息亦在列。此外，最多涉及2.8万名交易方人员姓名、以及最多3.8万名员工的姓名与工号。</p>
+      
+      <p class="section-body">公司于10月21日通过安全监控系统发现异常并启动调查，确认攻击者曾非法访问ZOZOTOWN的开发与生产环境，以及时尚社区平台“WEAR by ZOZO”的测试环境。攻击者利用ZOZOTOWN开发环境系统漏洞，读取并窃取数据库信息，还侵入管理页面，获取了生产环境所用云服务的认证凭据，并进一步窃取生产数据库中的数据；在WEAR平台测试环境中，攻击者则直接浏览并获取了会员信息。</p>
+      
+      <p class="section-body">本次新确认泄露的所有数据均来自ZOZOTOWN开发环境数据库。据ITmedia NEWS向ZOZO核实，该公司在开发环境数据库中复制使用过往生产环境数据，对客户姓名、联系方式等做了数据脱敏（masking），但交易方及员工信息未纳入脱敏范围。</p>
+      
+      <p class="section-body">公司在11月27日声明中已表示将重新审视开发与测试环境的数据管理政策，今后将把交易方和员工信息一并纳入防护与脱敏对象，以杜绝类似事件再次发生。</p>
+      
+    </div>
+    
+
+    
+    <div class="article-section article-section--insight">
+      <span class="section-label">专业人士视角</span>
+      <p class="section-body">企业常忽视开发环境的数据安全等级，误将非生产环境等同于低风险场景。此次事件凸显：未脱敏的敏感商业信息（如账户信息）一旦进入开发库，极易成为攻击跳板，需按生产数据同等标准实施访问控制与静态脱敏。</p>
+    </div>
+    
+
+    
+    <div class="importance-box imp-bg-s">
+      <span class="imp-label">重要性说明</span>
+      <p>ZOZO作为日本代表性电商科技企业，其开发环境数据库发生大规模第三方信息（1506家交易方银行账户等敏感信息）泄露，属于影响广泛的系统性安全事件，符合科技产业重大安全事件的S级判定标准。</p>
+    </div>
+    
+
+    <div class="source-link-box">
+      <p class="source-hint">原文（日语）</p>
+      <a href="https://www.itmedia.co.jp/news/article/2612/04/2000003745/" target="_blank" rel="noopener" class="source-link">
+        https://www.itmedia.co.jp/news/article/2612/04/2000003745/
+      </a>
+    </div>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <p>Japan Assistant · 为在日华人家庭整理</p>
+  <p class="footer-note">内容来源于各地官方及公开媒体，经 AI 翻译整理，仅供参考</p>
+</footer>
+
+</body>
+</html>
