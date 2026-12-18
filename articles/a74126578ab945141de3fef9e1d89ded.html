@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  
+  <title>Node.js 26系列曝“紧急”漏洞，远程可执行任意代码，需立即更新 — 日本生活情报</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta property="og:image" content="https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004178/10015225/2048">
+  
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../index.html" class="back-link">← 返回首页</a>
+    <div class="site-logo">
+      <span class="logo-jp">日本</span>
+      <span class="logo-zh">生活情报</span>
+    </div>
+  </div>
+  <div class="header-divider"></div>
+</header>
+
+<main class="article-main">
+  
+  
+  
+  
+  
+
+  <article class="article-detail">
+
+    
+    <div class="article-hero">
+      <img class="article-hero-img" src="https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004178/10015225/2048" alt="Node.js 26系列曝“紧急”漏洞，远程可执行任意代码，需立即更新" loading="lazy"
+           onerror="this.closest('.article-hero').style.display='none'">
+    </div>
+    
+
+    <div class="article-header">
+      <div class="article-meta-row">
+        <span class="imp-badge imp-s">S</span>
+        <span class="art-date">2026-12-18</span>
+        <span class="source-tag">ITmedia NEWS</span>
+        
+        <span class="region-tag"></span>
+      </div>
+
+      <h1 class="article-title">Node.js 26系列曝“紧急”漏洞，远程可执行任意代码，需立即更新</h1>
+
+      
+      <p class="article-lead">Node.js 26系（含26.15.0）存在高危漏洞CVE-2026-143945，攻击者无需认证即可远程触发内存损坏并执行任意代码。</p>
+      
+
+      <div class="article-labels">
+        
+        <span class="label-chip">科技</span>
+        
+        <span class="label-chip">数码</span>
+        
+      </div>
+    </div>
+
+    <div class="article-divider"></div>
+
+    
+    <div class="article-section">
+      <span class="section-label">全文中译</span>
+      
+      <p class="section-body">Node.js开发项目于12月17日（UTC时间）宣布，在Node.js 26系列中发现一个严重等级为“紧急”的安全漏洞（CVE-2026-143945）。该漏洞存在于Node.js内置的V8引擎JSON解析功能“JSON.parse()”中：当处理具有深层嵌套结构的恶意JSON数据时，虽会报语法错误，但程序将继续运行并导致内存损坏。攻击者可借此使服务进程崩溃，更可在特定条件下远程执行任意代码——Node.js安全团队已确认该利用可行。</p>
+      
+      <p class="section-body">该漏洞影响Node.js 26全版本（截至26.15.0）及Node.js 27的Alpha版；Node.js 24和22不受影响。修复版本Node.js 26.15.1已于12日发布，官方强烈建议用户尽快升级。即使应用层已实现try/catch错误捕获或使用框架自带JSON解析器，也无法阻止内存损坏。升级后，必须重启所有正在运行的Node.js进程。本漏洞由安全研究人员联合Anthropic公司及其研究团队发现并报告。</p>
+      
+    </div>
+    
+
+    
+    <div class="article-section article-section--insight">
+      <span class="section-label">专业人士视角</span>
+      <p class="section-body">此漏洞属底层引擎级风险，暴露了JavaScript生态中JSON解析机制的长期安全隐患；对在日华人企业运维的Node.js Web服务构成直接威胁，须立即评估生产环境版本并强制重启服务。</p>
+    </div>
+    
+
+    
+    <div class="importance-box imp-bg-s">
+      <span class="imp-label">重要性说明</span>
+      <p>Node.js是日本大量Web服务、企业系统及开发者基础设施的核心运行环境，该紧急漏洞允许未认证远程代码执行，直接影响在日华人技术从业者、创业公司及自建服务（如家庭NAS、博客、自动化工具）的安全，属重大产业级安全事件。</p>
+    </div>
+    
+
+    <div class="source-link-box">
+      <p class="source-hint">原文（日语）</p>
+      <a href="https://www.itmedia.co.jp/news/article/2612/18/2000004178/" target="_blank" rel="noopener" class="source-link">
+        https://www.itmedia.co.jp/news/article/2612/18/2000004178/
+      </a>
+    </div>
+
+  </article>
+</main>
+
+<footer class="site-footer">
+  <p>Japan Assistant · 为在日华人家庭整理</p>
+  <p class="footer-note">内容来源于各地官方及公开媒体，经 AI 翻译整理，仅供参考</p>
+</footer>
+
+</body>
+</html>
